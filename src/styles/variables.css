@@ -1,0 +1,30 @@
+:root {
+  --card-bg: #ffc0cb;
+  --label-bg: #ffa94d;
+  --label-text: #1e3a8a;
+  --content-bg-1: #ffe8ef; /* very light pink */
+  --content-bg-2: #fff5e6; /* light orange tint */
+  --content-text: #1f2937; /* gray-800 */
+  --border-color: #e5a1af;
+
+  --card-size: 600px; /* default */
+  --gap: calc(var(--card-size) * 0.04);
+  --radius: calc(var(--card-size) * 0.04);
+  --padding: calc(var(--card-size) * 0.05);
+
+  --font-family-active: 'KaiTi SC', 'Kaiti SC', 'KaiTi', 'STKaiti', 'FZKai', 'FZKai-Z03', serif;
+}
+
+/* font stacks */
+:root[data-font="lishu"] {
+  --font-family-active: 'STLiti', 'FZLiShu', 'LiSu', 'Kaiti SC', 'KaiTi', serif;
+}
+:root[data-font="kaiti"] {
+  --font-family-active: 'KaiTi SC', 'Kaiti SC', 'KaiTi', 'STKaiti', 'FZKai', 'FZKai-Z03', serif;
+}
+:root[data-font="heiti"] {
+  --font-family-active: 'Heiti SC', 'SimHei', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif;
+}
+:root[data-font="songti"] {
+  --font-family-active: 'Songti SC', 'SimSun', 'NSimSun', 'Times New Roman', serif;
+}
